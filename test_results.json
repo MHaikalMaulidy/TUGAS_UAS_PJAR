@@ -1,0 +1,163 @@
+{
+  "waktu": "2026-07-11 06:58:52",
+  "durasi_detik": 4.6,
+  "total": 22,
+  "lulus": 22,
+  "gagal": 0,
+  "hasil": [
+    {
+      "kode": "TC-01",
+      "nama": "Koneksi TCP (3-way handshake) + LOGIN",
+      "status": "PASS",
+      "bukti": "WELCOME diterima: room=umum, protokol v1.0",
+      "durasi": 0.32
+    },
+    {
+      "kode": "TC-02",
+      "nama": "Broadcast pesan ke seluruh anggota room",
+      "status": "PASS",
+      "bukti": "budi menerima: sender=andi text='halo semua'",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-03",
+      "nama": "Pesan privat hanya sampai ke tujuan",
+      "status": "PASS",
+      "bukti": "budi menerima privat dari andi; cinta TIDAK menerima (terisolasi)",
+      "durasi": 1.0
+    },
+    {
+      "kode": "TC-04",
+      "nama": "Isolasi antar-room (JOIN)",
+      "status": "PASS",
+      "bukti": "cinta di room 'kelompok1' tidak menerima pesan room 'umum'; budi (room sama) menerima",
+      "durasi": 1.0
+    },
+    {
+      "kode": "TC-05",
+      "nama": "Daftar user & room online (LIST)",
+      "status": "PASS",
+      "bukti": "users=['andi', 'budi', 'cinta'] rooms={'kelompok1': 1, 'umum': 2}",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-06",
+      "nama": "Heartbeat PING/PONG + ukur RTT",
+      "status": "PASS",
+      "bukti": "PONG diterima, RTT = 0.12 ms",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-07",
+      "nama": "Permintaan statistik server (STATS)",
+      "status": "PASS",
+      "bukti": "active_clients=3, messages_relayed=4, bytes_in=513",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-08",
+      "nama": "Dashboard monitoring via HTTP",
+      "status": "PASS",
+      "bukti": "GET / -> 200 (dashboard HTML 1742 byte), GET /stats -> 200 (active=3), GET /health -> 200, GET /tidakada -> 404",
+      "durasi": 0.04
+    },
+    {
+      "kode": "TC-09",
+      "nama": "Fragmentasi: pesan dikirim byte-per-byte",
+      "status": "PASS",
+      "bukti": "70 byte terpisah dirakit ulang jadi 1 pesan utuh: 'pesan-terpecah-1234567890'",
+      "durasi": 0.15
+    },
+    {
+      "kode": "TC-10",
+      "nama": "Coalescing: 3 pesan menempel dalam 1 segmen",
+      "status": "PASS",
+      "bukti": "159 byte -> server memisahkan menjadi 3 pesan: ['gabung-1', 'gabung-2', 'gabung-3']",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-11",
+      "nama": "Username duplikat ditolak",
+      "status": "PASS",
+      "bukti": "ERROR 409: username 'dewi' sedang dipakai",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-12",
+      "nama": "JSON rusak ditolak, koneksi tetap hidup",
+      "status": "PASS",
+      "bukti": "ERROR 400: pesan tidak valid: JSON tidak valid: Expec... lalu PING->PONG sukses",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-13",
+      "nama": "Perintah sebelum LOGIN ditolak",
+      "status": "PASS",
+      "bukti": "ERROR 401: silakan LOGIN terlebih dahulu",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-14",
+      "nama": "Tipe pesan tidak dikenal ditolak",
+      "status": "PASS",
+      "bukti": "ERROR 404: tipe pesan 'TERBANG' tidak dikenal",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-15",
+      "nama": "Pesan privat ke user tidak dikenal",
+      "status": "PASS",
+      "bukti": "ERROR 404: user 'hantu' tidak ditemukan/offline",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-16",
+      "nama": "Teks > 2000 karakter ditolak",
+      "status": "PASS",
+      "bukti": "ERROR 413: teks maksimal 2000 karakter; koneksi tetap normal",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-17",
+      "nama": "Frame > 8 KB ditolak, koneksi ditutup",
+      "status": "PASS",
+      "bukti": "ERROR 413 lalu server menutup koneksi (proteksi memori)",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-18",
+      "nama": "Flooding dibatasi rate limiter",
+      "status": "PASS",
+      "bukti": "40 pesan beruntun -> ERROR 429: terlalu banyak pesan, mohon melambat",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-19",
+      "nama": "Idle timeout: client mati diputus",
+      "status": "PASS",
+      "bukti": "tanpa aktivitas 2.0s -> server memutus: \"Koneksi diputus: tidak ada aktivitas.\"",
+      "durasi": 2.0
+    },
+    {
+      "kode": "TC-20",
+      "nama": "Putus mendadak (TCP RST) ditangani",
+      "status": "PASS",
+      "bukti": "ConnectionReset terdeteksi, server menyiarkan: \"korban keluar dari chat.\" dan tetap melayani client lain",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-21",
+      "nama": "Server offline: ConnectionRefused",
+      "status": "PASS",
+      "bukti": "ConnectionRefusedError ditangkap (111) dalam 0 ms -> client masuk mode retry",
+      "durasi": 0.0
+    },
+    {
+      "kode": "TC-22",
+      "nama": "Graceful shutdown diberitahukan",
+      "status": "PASS",
+      "bukti": "server mengirim: \"Server akan dimatikan. Koneksi ditutup.\" sebelum socket ditutup",
+      "durasi": 0.0
+    }
+  ]
+}

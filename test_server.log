@@ -1,0 +1,84 @@
+==============================================================
+  NetChat Server  |  protokol TCP  |  versi 1.0
+==============================================================
+[06:58:47] INFO  Dashboard HTTP: http://192.0.2.2:8180/
+[06:58:47] INFO  Server TCP siap di 0.0.0.0:5150 (LAN: 192.0.2.2)
+[06:58:47] INFO  Batas client: 50 | idle timeout: 90s
+[06:58:47] INFO  koneksi baru dari 127.0.0.1:38964
+[06:58:47] INFO  koneksi putus (anon@127.0.0.1:38964): peer menutup koneksi
+[06:58:47] INFO  koneksi ditutup: anon@127.0.0.1:38964 (durasi 0.0s)
+[06:58:47] INFO  koneksi baru dari 127.0.0.1:38966
+[06:58:47] INFO  LOGIN sukses: andi@127.0.0.1:38966
+[06:58:47] INFO  koneksi baru dari 127.0.0.1:38982
+[06:58:47] INFO  LOGIN sukses: budi@127.0.0.1:38982
+[06:58:47] INFO  MSG [umum] andi: halo semua
+[06:58:47] INFO  koneksi baru dari 127.0.0.1:38994
+[06:58:47] INFO  LOGIN sukses: cinta@127.0.0.1:38994
+[06:58:47] INFO  PRIVATE andi -> budi
+[06:58:48] INFO  JOIN cinta: umum -> kelompok1
+[06:58:48] INFO  MSG [umum] andi: pesan room umum
+[06:58:49] INFO  koneksi baru dari 127.0.0.1:39006
+[06:58:49] INFO  LOGIN sukses: frag_user@127.0.0.1:39006
+[06:58:49] INFO  koneksi putus (budi@127.0.0.1:38982): peer menutup koneksi
+[06:58:49] INFO  koneksi ditutup: budi@127.0.0.1:38982 (durasi 2.1s)
+[06:58:49] INFO  koneksi putus (andi@127.0.0.1:38966): peer menutup koneksi
+[06:58:49] INFO  koneksi ditutup: andi@127.0.0.1:38966 (durasi 2.1s)
+[06:58:49] INFO  MSG [umum] frag_user: pesan-terpecah-1234567890
+[06:58:49] INFO  MSG [umum] frag_user: gabung-1
+[06:58:49] INFO  MSG [umum] frag_user: gabung-2
+[06:58:49] INFO  MSG [umum] frag_user: gabung-3
+[06:58:49] INFO  koneksi baru dari 127.0.0.1:39014
+[06:58:49] INFO  LOGIN sukses: dewi@127.0.0.1:39014
+[06:58:49] INFO  koneksi putus (frag_user@127.0.0.1:39006): peer menutup koneksi
+[06:58:49] INFO  koneksi ditutup: frag_user@127.0.0.1:39006 (durasi 0.2s)
+[06:58:49] INFO  koneksi baru dari 127.0.0.1:39030
+[06:58:49] INFO  ERROR 409 -> anon@127.0.0.1:39030 : username 'dewi' sedang dipakai
+[06:58:49] INFO  ERROR 400 -> anon@127.0.0.1:39030 : pesan tidak valid: JSON tidak valid: Expecting property name enclosed in double quotes
+[06:58:49] INFO  ERROR 401 -> anon@127.0.0.1:39030 : silakan LOGIN terlebih dahulu
+[06:58:49] INFO  ERROR 404 -> dewi@127.0.0.1:39014 : tipe pesan 'TERBANG' tidak dikenal
+[06:58:49] INFO  ERROR 404 -> dewi@127.0.0.1:39014 : user 'hantu' tidak ditemukan/offline
+[06:58:49] INFO  ERROR 413 -> dewi@127.0.0.1:39014 : teks maksimal 2000 karakter
+[06:58:49] INFO  koneksi baru dari 127.0.0.1:39034
+[06:58:49] INFO  LOGIN sukses: flooder@127.0.0.1:39034
+[06:58:49] INFO  ERROR 413 -> flooder@127.0.0.1:39034 : frame melebihi 8192 byte tanpa delimiter
+[06:58:49] INFO  koneksi ditutup: flooder@127.0.0.1:39034 (durasi 0.0s)
+[06:58:49] INFO  koneksi baru dari 127.0.0.1:39036
+[06:58:49] INFO  LOGIN sukses: spammer@127.0.0.1:39036
+[06:58:49] INFO  MSG [umum] spammer: spam-0
+[06:58:49] INFO  MSG [umum] spammer: spam-1
+[06:58:49] INFO  MSG [umum] spammer: spam-2
+[06:58:49] INFO  MSG [umum] spammer: spam-3
+[06:58:49] INFO  MSG [umum] spammer: spam-4
+[06:58:49] INFO  MSG [umum] spammer: spam-5
+[06:58:49] INFO  MSG [umum] spammer: spam-6
+[06:58:49] INFO  MSG [umum] spammer: spam-7
+[06:58:49] INFO  MSG [umum] spammer: spam-8
+[06:58:49] INFO  ERROR 429 -> spammer@127.0.0.1:39036 : terlalu banyak pesan, mohon melambat
+[06:58:49] INFO  ERROR 429 -> spammer@127.0.0.1:39036 : terlalu banyak pesan, mohon melambat
+[06:58:49] INFO  ERROR 429 -> spammer@127.0.0.1:39036 : terlalu banyak pesan, mohon melambat
+[06:58:49] WARNING gagal kirim ke spammer@127.0.0.1:39036: gagal mengirim: [Errno 32] Broken pipe
+[06:58:49] INFO  koneksi ditutup: spammer@127.0.0.1:39036 (durasi 0.0s)
+[06:58:51] INFO  koneksi baru dari 127.0.0.1:39046
+[06:58:51] INFO  LOGIN sukses: saksi@127.0.0.1:39046
+[06:58:51] INFO  koneksi baru dari 127.0.0.1:39050
+[06:58:51] INFO  LOGIN sukses: korban@127.0.0.1:39050
+[06:58:51] INFO  koneksi putus (korban@127.0.0.1:39050): koneksi terputus: [Errno 104] Connection reset by peer
+[06:58:51] INFO  koneksi ditutup: korban@127.0.0.1:39050 (durasi 0.0s)
+
+[06:58:51] INFO  Shutdown diminta -> memberi tahu semua client...
+[06:58:51] INFO  koneksi putus (dewi@127.0.0.1:39014): peer menutup koneksi
+[06:58:51] INFO  koneksi ditutup: dewi@127.0.0.1:39014 (durasi 2.0s)
+[06:58:51] INFO  koneksi putus (saksi@127.0.0.1:39046): peer menutup koneksi
+[06:58:51] INFO  koneksi ditutup: saksi@127.0.0.1:39046 (durasi 0.0s)
+[06:58:51] INFO  koneksi putus (cinta@127.0.0.1:38994): peer menutup koneksi
+[06:58:51] INFO  koneksi ditutup: cinta@127.0.0.1:38994 (durasi 4.2s)
+[06:58:51] WARNING gagal kirim ke saksi@127.0.0.1:39046: gagal mengirim: [Errno 9] Bad file descriptor
+[06:58:51] INFO  Server berhenti. Statistik akhir: {'uptime_seconds': 4.5, 'started_at': '2026-07-11 06:58:47', 'total_connections': 11, 'active_clients': 1, 'messages_relayed': 26, 'private_messages': 1, 'bytes_in': 6551, 'bytes_out': 7501, 'errors': 10}
+us (dewi@127.0.0.1:39014): peer menutup koneksi
+[2026-07-11 06:58:51] INFO  koneksi ditutup: dewi@127.0.0.1:39014 (durasi 2.0s)
+[2026-07-11 06:58:51] INFO  koneksi putus (saksi@127.0.0.1:39046): peer menutup koneksi
+[2026-07-11 06:58:51] INFO  koneksi ditutup: saksi@127.0.0.1:39046 (durasi 0.0s)
+[2026-07-11 06:58:51] INFO  koneksi putus (cinta@127.0.0.1:38994): peer menutup koneksi
+[2026-07-11 06:58:51] INFO  koneksi ditutup: cinta@127.0.0.1:38994 (durasi 4.2s)
+[2026-07-11 06:58:51] WARNING gagal kirim ke saksi@127.0.0.1:39046: gagal mengirim: [Errno 9] Bad file descriptor
+[2026-07-11 06:58:51] INFO  Server berhenti. Statistik akhir: {'uptime_seconds': 4.5, 'started_at': '2026-07-11 06:58:47', 'total_connections': 11, 'active_clients': 1, 'messages_relayed': 26, 'private_messages': 1, 'bytes_in': 6551, 'bytes_out': 7501, 'errors': 10}

@@ -1,0 +1,15 @@
+[2026-07-11 06:58:47] INFO  Server TCP siap di 0.0.0.0:5151 (LAN: 192.0.2.2)
+[2026-07-11 06:58:47] INFO  Batas client: 50 | idle timeout: 2s
+[2026-07-11 06:58:47] INFO  koneksi baru dari 127.0.0.1:36378
+[2026-07-11 06:58:47] INFO  koneksi putus (anon@127.0.0.1:36378): peer menutup koneksi
+[2026-07-11 06:58:47] INFO  koneksi ditutup: anon@127.0.0.1:36378 (durasi 0.0s)
+[2026-07-11 06:58:49] INFO  koneksi baru dari 127.0.0.1:36384
+[2026-07-11 06:58:49] INFO  LOGIN sukses: pendiam@127.0.0.1:36384
+[2026-07-11 06:58:51] INFO  idle timeout: pendiam@127.0.0.1:36384 diputus
+[2026-07-11 06:58:51] INFO  koneksi ditutup: pendiam@127.0.0.1:36384 (durasi 2.0s)
+[2026-07-11 06:58:51] INFO  koneksi baru dari 127.0.0.1:36386
+[2026-07-11 06:58:51] INFO  LOGIN sukses: terakhir@127.0.0.1:36386
+[2026-07-11 06:58:51] INFO  Shutdown diminta -> memberi tahu semua client...
+[2026-07-11 06:58:51] INFO  koneksi putus (terakhir@127.0.0.1:36386): peer menutup koneksi
+[2026-07-11 06:58:51] INFO  koneksi ditutup: terakhir@127.0.0.1:36386 (durasi 0.0s)
+[2026-07-11 06:58:51] INFO  Server berhenti. Statistik akhir: {'uptime_seconds': 4.5, 'started_at': '2026-07-11 06:58:47', 'total_connections': 3, 'active_clients': 0, 'messages_relayed': 0, 'private_messages': 0, 'bytes_in': 117, 'bytes_out': 552, 'errors': 0}

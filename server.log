@@ -1,0 +1,43 @@
+[2026-07-15 01:05:43] INFO  Dashboard HTTP: http://192.0.2.2:8091/
+[2026-07-15 01:05:43] INFO  Server TCP siap di 0.0.0.0:5060 (LAN: 192.0.2.2)
+[2026-07-15 01:05:43] INFO  Batas client: 50 | idle timeout: 90s
+[2026-07-15 01:05:47] INFO  koneksi baru dari 127.0.0.1:50248
+[2026-07-15 01:05:47] INFO  LOGIN sukses: webuser@127.0.0.1:50248
+[2026-07-15 01:05:49] INFO  koneksi baru dari 127.0.0.1:50258
+[2026-07-15 01:05:49] INFO  LOGIN sukses: tester2@127.0.0.1:50258
+[2026-07-15 01:05:50] INFO  MSG [umum] webuser: halo dari web!
+[2026-07-15 01:05:52] INFO  PRIVATE webuser -> tester2
+[2026-07-15 01:05:56] INFO  ERROR 404 -> webuser@127.0.0.1:50248 : tipe pesan 'TIDAKADA' tidak dikenal
+[2026-07-15 01:05:57] INFO  koneksi putus (webuser@127.0.0.1:50248): peer menutup koneksi
+[2026-07-15 01:05:57] INFO  koneksi ditutup: webuser@127.0.0.1:50248 (durasi 10.2s)
+[2026-07-15 01:05:57] INFO  koneksi putus (tester2@127.0.0.1:50258): peer menutup koneksi
+[2026-07-15 01:05:57] INFO  koneksi ditutup: tester2@127.0.0.1:50258 (durasi 8.0s)
+[2026-07-15 08:31:12] INFO  Dashboard HTTP: http://192.168.1.8:8080/
+[2026-07-15 08:31:12] INFO  Server TCP siap di 0.0.0.0:5050 (LAN: 192.168.1.8)
+[2026-07-15 08:31:12] INFO  Batas client: 50 | idle timeout: 90s
+[2026-07-15 08:31:20] INFO  koneksi baru dari 127.0.0.1:42271
+[2026-07-15 08:31:20] INFO  LOGIN sukses: naufal@127.0.0.1:42271
+[2026-07-15 08:31:33] INFO  koneksi baru dari 127.0.0.1:42282
+[2026-07-15 08:31:33] INFO  LOGIN sukses: haikal@127.0.0.1:42282
+[2026-07-15 08:31:38] INFO  MSG [umum] naufal: halooo
+[2026-07-15 08:31:42] INFO  MSG [umum] haikal: halooo juga
+[2026-07-15 09:50:37] INFO  Dashboard HTTP: http://10.10.12.114:8080/
+[2026-07-15 09:50:37] INFO  Server TCP siap di 0.0.0.0:5050 (LAN: 10.10.12.114)
+[2026-07-15 09:50:37] INFO  Batas client: 50 | idle timeout: 90s
+[2026-07-15 09:58:51] INFO  koneksi baru dari 127.0.0.1:25546
+[2026-07-15 09:58:51] INFO  LOGIN sukses: haikal@127.0.0.1:25546
+[2026-07-15 09:59:06] INFO  MSG [umum] haikal: haloooo
+[2026-07-15 09:59:20] INFO  koneksi baru dari 127.0.0.1:25570
+[2026-07-15 09:59:20] INFO  LOGIN sukses: atmin@127.0.0.1:25570
+[2026-07-15 09:59:25] INFO  MSG [umum] haikal: haloooo
+[2026-07-15 09:59:25] INFO  MSG [umum] atmin: halo
+[2026-07-15 09:59:29] INFO  MSG [umum] haikal: mok mok
+[2026-07-15 09:59:30] INFO  MSG [umum] atmin: atmin datang
+[2026-07-15 09:59:34] INFO  MSG [umum] atmin: ppp
+[2026-07-15 10:00:07] INFO  MSG [umum] atmin: dipantau atmin
+[2026-07-15 10:00:32] INFO  koneksi ditutup: atmin@127.0.0.1:25570 (durasi 71.8s)
+[2026-07-15 10:00:35] INFO  koneksi baru dari 127.0.0.1:41935
+[2026-07-15 10:00:35] INFO  LOGIN sukses: atmin2@127.0.0.1:41935
+[2026-07-15 10:00:40] INFO  MSG [umum] atmin2: atmin datang
+[2026-07-15 10:01:16] INFO  koneksi putus (atmin2@127.0.0.1:41935): peer menutup koneksi
+[2026-07-15 10:01:16] INFO  koneksi ditutup: atmin2@127.0.0.1:41935 (durasi 41.6s)
